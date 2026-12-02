@@ -24,23 +24,23 @@ void GraphNode::AddEdgeToParentNode(GraphEdge *edge)
 
 void GraphNode::AddEdgeToChildNode(std::unique_ptr<GraphEdge> edge)
 {
-    _childEdges.push_back(edge); // TODO
+    _childEdges.push_back(std::move(edge)); 
 }
 
 
-void GraphNode::moveChatbotHere(ChatBot chatbot) 
+void GraphNode::moveChatbotHere(ChatBot&& chatbot) 
 {
-    _chatBot = chatbot; // TODO
-    _chatBot->SetCurrentNode(this); // TODO
+    _chatBot = std::move(chatbot); 
+    _chatBot.SetCurrentNode(this); 
 }
 
 void GraphNode::MoveChatbotToNewNode(GraphNode *newNode)
 {
-    newNode->moveChatbotHere(std::move(_chatBot)); // TODO
+    newNode->moveChatbotHere(std::move(_chatBot)); 
 }
 
 
 GraphEdge *GraphNode::GetChildEdgeAtIndex(int index)
 {
-    return _childEdges[index]; // TODO
+    return _childEdges[index].get(); 
 }

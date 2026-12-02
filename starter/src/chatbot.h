@@ -22,13 +22,10 @@ public:
     ChatBot();                     // constructor
     ChatBot(std::string filename); // constructor (filename is ignored in CLI)
     ~ChatBot();
-
-    // TODO the following:
-        // TODO: add copy constructor
-        // TODO: add copy assignment operator
-        // TODO: add move constructor
-        // TODO: add move assignment operator
-    // END OF TODO
+    ChatBot(const ChatBot &source);
+    ChatBot& operator=(const ChatBot &source);
+    ChatBot(ChatBot &&source);
+    ChatBot& operator=(ChatBot &&source);
 
     // getters / setters
     void SetCurrentNode(GraphNode *node);

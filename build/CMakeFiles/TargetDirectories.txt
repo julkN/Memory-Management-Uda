@@ -1,0 +1,3 @@
+/home/juanin/c++-porject/cd0425-Memory-Management-project/build/CMakeFiles/membot.dir
+/home/juanin/c++-porject/cd0425-Memory-Management-project/build/CMakeFiles/edit_cache.dir
+/home/juanin/c++-porject/cd0425-Memory-Management-project/build/CMakeFiles/rebuild_cache.dir

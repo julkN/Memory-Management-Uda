@@ -15,8 +15,8 @@ class ChatBotPanelDialog; // Forward declaration for GUI compatibility (deprecat
 class ChatLogic
 {
 private:
-    // data handles (owned)
-    std::vector<GraphNode *> _nodes; // TODO
+
+    std::vector<std::unique_ptr<GraphNode>> _nodes;
 
 
     // data handles (not owned)
